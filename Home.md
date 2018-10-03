@@ -1,2 +1,2 @@
-#Indice
+# Indice
 -Installare pyenv su macOS
