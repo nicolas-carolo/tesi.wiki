@@ -8,9 +8,10 @@ Successivamente dobbiamo installare pyenv aprendo il terminale e digitando il se
 
 A questo punto possiamo installare una versione di Python 3 in pyenv utilizzando il seguente comando:
 
-`pyenv install 3.7.0`
+`CFLAGS="-I$(xcrun --show-sdk-path)/usr/include" pyenv install -v 3.7.0`
 
 In questo caso ho installato la versione 3.7.0 di Python in quanto, al momento in cui sto scrivendo è la più recente.
+
 Per rimuovere la versione di Python appena installata invece dovrete utilizzare:
 
 `pyenv uninstall 3.7.0`
